@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¡Tu Reset Guide está lista! · The 2027 Reset Guide</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eef0f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.ok{max-width:720px;margin:20px auto 0;padding:44px 34px;text-align:center}
+.ok h1{font-size:clamp(38px,6vw,60px);margin:6px 0 14px}
+.ok img{width:120px;margin:0 auto 6px;display:block}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:26px 0}
+.feat div{padding:18px;border-radius:20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+.feat b{display:block;margin-bottom:4px}.feat span{font-size:15px;color:#b9c0dd}
+.r90{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.r90 h2{font-size:clamp(30px,4vw,46px);margin-bottom:14px}
+.r90 img{width:100%;max-width:290px;justify-self:center;border-radius:26px;border:3px solid rgba(255,255,255,.3)}
+@media(max-width:820px){.r90{grid-template-columns:1fr}.r90 img{max-width:220px;order:-1}.feat{grid-template-columns:1fr}.ok{padding:34px 20px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">Reset <em>90</em></a></div></header>
+<main>
+<section class="wrap">
+  <div class="glass ok">
+    <img src="https://www.kimberlytg.com/reset90/img/michi-baile.png" alt="" width="120" height="120">
+    <p class="kick">The 2027 Reset Guide</p>
+    <h1>¡Tu RESET GUIDE <em>está listo!</em></h1>
+    <p class="mut">También te lo envié a tu correo (revisa la carpeta de promociones o spam si no lo ves). Puedes descargarlo ahora mismo:</p>
+    <p style="margin:24px 0 10px"><a class="btn btn-main" id="dl" href="The-2027-Reset-Guide.pdf" download>Descargar mi guía (PDF) ↓</a></p>
+    <p class="mut" style="font-size:15px;margin-top:18px">Esta guía es tu primer paso: 7 días para mirar tu vida con calma y elegir hacia dónde quieres ir en 2027. 💕</p>
+  </div>
+</section>
+
+<section class="night">
+  <div class="wrap r90">
+    <div>
+      <p class="kick" style="color:var(--rose2)">¿Lista para el siguiente paso?</p>
+      <h2>7 días es el comienzo. <em>90 días lo cambian todo.</em></h2>
+      <p class="mut">RESET 90 — The 2027 Edition es mi sistema completo para trabajar tus objetivos del 1 de enero al 31 de marzo de 2027. No es un PDF: es una plataforma web que abres desde tu móvil o computadora.</p>
+      <div class="feat">
+        <div><b>Test inicial</b><span>para saber dónde estás en cada área.</span></div>
+        <div><b>Mandala de 64 acciones</b><span>tu meta dividida en 8 áreas.</span></div>
+        <div><b>Hábitos y objetivos</b><span>trackers diarios y semanales.</span></div>
+        <div><b>Plan de 90 días</b><span>finanzas, salud, alimentación y hogar.</span></div>
+      </div>
+      <a class="btn btn-main" data-reset="gracias" href="https://www.kimberlytg.com/reset90/">Conocer RESET 90 →</a>
+    </div>
+    <img src="https://www.kimberlytg.com/reset90/m-vision.jpg" alt="Visión 2027 en RESET 90" loading="lazy" width="290" height="628">
+  </div>
+</section>
+</main>
+<footer><p>© 2026 Kimberly · <a href="https://www.kimberlytg.com/reset90/privacidad.html">Privacidad</a></p></footer>
+<script src="funnel.js"></script>
+<script>document.getElementById('dl').addEventListener('click', () => track('file_download', { file_name: 'The-2027-Reset-Guide.pdf' }));</script>
+</body>
+</html>
