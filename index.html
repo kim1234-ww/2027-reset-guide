@@ -110,7 +110,7 @@ if (FUNNEL.tallyId) {
   const p = new URLSearchParams({ alignLeft: 1, hideTitle: 1, transparentBackground: 1, dynamicHeight: 1 });
   ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref'].forEach(k => p.set(k, SRC[k] || ''));
   if (!SRC.utm_source) p.set('utm_source', 'directo');
-  box.innerHTML = '<iframe data-tally-src="https://tally.so/embed/' + FUNNEL.tallyId + '?' + p + '" loading="lazy" title="Recibe tu guía gratis"></iframe>';
+  box.innerHTML = '<iframe src="https://tally.so/embed/' + FUNNEL.tallyId + '?' + p + '" title="Recibe tu guía gratis"></iframe>';
   const s = document.createElement('script'); s.src = 'https://tally.so/widgets/embed.js';
   s.onload = () => window.Tally && Tally.loadEmbeds(); document.body.appendChild(s);
   window.addEventListener('message', e => {
