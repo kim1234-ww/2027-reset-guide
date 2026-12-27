@@ -1,6 +1,6 @@
 /* ===== CONFIGURA AQUÍ ===== */
 const FUNNEL = {
-  tallyId: '',          // ID del formulario de Tally (lo que va después de tally.so/r/ ). Vacío = el formulario aún no está conectado
+  tallyId: 'q5P2NY',          // ID del formulario de Tally (lo que va después de tally.so/r/ ). Vacío = el formulario aún no está conectado
   gaId: '',             // ID de Google Analytics 4 (G-XXXXXXX). Vacío = sin analítica
   landing: 'https://www.kimberlytg.com/reset90/',
   hotlink: 'https://go.hotmart.com/'   // enlace de afiliada de Hotmart: go.hotmart.com/<código>
